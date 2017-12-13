@@ -17,5 +17,23 @@ Ref. <http://cloudstack.apache.org/api/apidocs-4.10/>
 | API | alias | CloudStack |
 | --- | ----- | ---------- |
 | `AuthorizeSecurityGroupEgress(SecurityGroupRule, AsyncInfo)` | `CreateEgressRule` | [authorizeSecurityGroupEgress](http://cloudstack.apache.org/api/apidocs-4.10/apis/authorizeSecurityGroupEgress.html) |
-| `AuthorizeSecurityGroupIngress(SecurityGroupRule, AsyncInfo)` | `CreateIngressRule` | [authorizeSecurityGroupEgress](http://cloudstack.apache.org/api/apidocs-4.10/apis/authorizeSecurityGroupIngress.html) | `CreateSecurityGroupWithRules(name string, ingress, egress []SecurityGroupRule, AsyncInfo)` || [createSecurityGroup](http://cloudstack.apache.org/api/apidocs-4.10/apis/createSecurityGroup.html) |
+| `AuthorizeSecurityGroupIngress(SecurityGroupRule, AsyncInfo)` | `CreateIngressRule` | [authorizeSecurityGroupEgress](http://cloudstack.apache.org/api/apidocs-4.10/apis/authorizeSecurityGroupIngress.html) |
+| `CreateSecurityGroupWithRules(name string, ingress, egress []SecurityGroupRule, AsyncInfo)` || [createSecurityGroup](http://cloudstack.apache.org/api/apidocs-4.10/apis/createSecurityGroup.html) |
 | `DeleteSecurityGroup(name string)` || [deleteSecurityGroup](http://cloudstack.apache.org/api/apidocs-4.10/apis/deleteSecurityGroup.html) |
+
+## AffinityGroup (`affinitygroup.go`)
+
+
+| API | comment | CloudStack |
+| --- | ----- | ---------- |
+| `CreateAffintiyGroup(name string, AsyncInfo)` | :warning: it manages type: `host anti-affinity` :warning: | [createAffinityGroup](http://cloudstack.apache.org/api/apidocs-4.10/apis/createAffinityGroup.html) |
+| `DeleteAffinityGroup(name string, AsyncInfo)`|| [delteAffinityGroup](http://cloudstack.apache.org/api/apidocs-4.10/apis/deleteAffinityGroup.html) |
+
+## IP (`ip.go`)
+
+| API | alias | CloudStack |
+| --- | ----- | ---------- |
+| `AssociateIpAddress(IpAddressProfile, AsyncInfo)` | `CreateIpAddress` | [associateIpAddress](http://cloudstack.apache.org/api/apidocs-4.10/apis/associateIpAddress.html) |
+| `DisassociateIpAddress(IpAddressProfile, AsyncInfo)` | `DestroyIpAddress` | [destroyIpAddress](http://cloudstack.apache.org/api/apidocs-4.10/apis/disassociateIpAddress.html) |
+| `AddIpToNic(NicId, IpAddress, AsyncInfo)` || [addIpToNic](http://cloudstack.apache.org/api/apidocs-4.10/apis/addIpToNic.html) |
+| `RemoveIpFromNic(IpAddressId, AsyncInfo)` || [removeIpFromNic](http://cloudstack.apache.org/api/apidocs-4.10/apis/removeIpFromNic.html) |
