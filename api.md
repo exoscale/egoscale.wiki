@@ -44,3 +44,4 @@ Ref. <http://cloudstack.apache.org/api/apidocs-4.10/>
 | `DisassociateIpAddress(IpAddressProfile, AsyncInfo)` | `DestroyIpAddress` | [destroyIpAddress](http://cloudstack.apache.org/api/apidocs-4.10/apis/disassociateIpAddress.html) |
 | `AddIpToNic(NicId, IpAddress, AsyncInfo)` || [addIpToNic](http://cloudstack.apache.org/api/apidocs-4.10/apis/addIpToNic.html) |
 | `RemoveIpFromNic(IpAddressId, AsyncInfo)` || [removeIpFromNic](http://cloudstack.apache.org/api/apidocs-4.10/apis/removeIpFromNic.html) |
+| `ListNics(VirtualMachineId)` || [listNics](http://cloudstack.apache.org/api/apidocs-4.10/apis/listNics.html)
