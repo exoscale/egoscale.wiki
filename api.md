@@ -1,5 +1,12 @@
 Ref. <http://cloudstack.apache.org/api/apidocs-4.10/>
 
+## Topology (`topology.go`)
+
+| API | CloudStack |
+| --- | ---------- |
+| `GetZones(url.Values)` | [listZones](http://cloudstack.apache.org/api/apidocs-4.10/apis/listZones.html) |
+| `GetAllZones() maps[string]*Zone` | [listZones](http://cloudstack.apache.org/api/apidocs-4.10/apis/listZones.html) |
+
 ## VirtualMachine (`vm.go`)
 
 | API       | alias     | CloudStack  |
