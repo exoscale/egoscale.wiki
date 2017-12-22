@@ -6,6 +6,8 @@ Ref. <http://cloudstack.apache.org/api/apidocs-4.10/>
 | --- | ---------- |
 | `GetZones(url.Values)` | [listZones](http://cloudstack.apache.org/api/apidocs-4.10/apis/listZones.html) |
 | `GetAllZones() maps[string]*Zone` | [listZones](http://cloudstack.apache.org/api/apidocs-4.10/apis/listZones.html) |
+| `GetSecurityGroups(url.Values) []*SecurityGroup`| [listSecurityGroups](http://cloudstack.apache.org/api/apidocs-4.10/apis/listSecurityGroups.html) |
+| `GetAllSecurityGroups() maps[string]*SecurityGroup`| [listSecurityGroups](http://cloudstack.apache.org/api/apidocs-4.10/apis/listSecurityGroups.html) |
 
 ## VirtualMachine (`vm.go`)
 
@@ -23,10 +25,13 @@ Ref. <http://cloudstack.apache.org/api/apidocs-4.10/>
 
 | API | alias | CloudStack |
 | --- | ----- | ---------- |
-| `AuthorizeSecurityGroupEgress(SecurityGroupRule, AsyncInfo)` | `CreateEgressRule` | [authorizeSecurityGroupEgress](http://cloudstack.apache.org/api/apidocs-4.10/apis/authorizeSecurityGroupEgress.html) |
-| `AuthorizeSecurityGroupIngress(SecurityGroupRule, AsyncInfo)` | `CreateIngressRule` | [authorizeSecurityGroupEgress](http://cloudstack.apache.org/api/apidocs-4.10/apis/authorizeSecurityGroupIngress.html) |
-| `CreateSecurityGroupWithRules(name string, ingress, egress []SecurityGroupRule, AsyncInfo)` || [createSecurityGroup](http://cloudstack.apache.org/api/apidocs-4.10/apis/createSecurityGroup.html) |
+| `AuthorizeSecurityGroupEgress(SecurityGroupRuleProfile, AsyncInfo)` | `CreateEgressRule` | [authorizeSecurityGroupEgress](http://cloudstack.apache.org/api/apidocs-4.10/apis/authorizeSecurityGroupEgress.html) |
+| `AuthorizeSecurityGroupIngress(SecurityGroupRuleProfile, AsyncInfo)` | `CreateIngressRule` | [authorizeSecurityGroupEgress](http://cloudstack.apache.org/api/apidocs-4.10/apis/authorizeSecurityGroupIngress.html) |
+| `CreateSecurityGroupWithRules(name string, ingress, egress []SecurityGroupRuleProfile, AsyncInfo)` || [createSecurityGroup](http://cloudstack.apache.org/api/apidocs-4.10/apis/createSecurityGroup.html) |
 | `DeleteSecurityGroup(name string)` || [deleteSecurityGroup](http://cloudstack.apache.org/api/apidocs-4.10/apis/deleteSecurityGroup.html) |
+| - | `GetAllSecurityGroups`, `GetSecurityGroups` | [listSecurityGroups](http://cloudstack.apache.org/api/apidocs-4.10/apis/listSecurityGroups.html)
+| `RevokeSecurityGroupEgress(SecurityGroupRuleId, AsyncInfo)` | `DeleteEgressRule` | [revokeSecurityGroupEgress](http://cloudstack.apache.org/api/apidocs-4.10/apis/revokeSecurityGroupEgress.html) |
+| `RevokeSecurityGroupIngress(SecurityGroupRuleId, AsyncInfo)` | `DeleteIngressRule` | [revokeSecurityGroupEgress](http://cloudstack.apache.org/api/apidocs-4.10/apis/revokeSecurityGroupIngress.html) |
 
 ## AffinityGroup (`affinitygroup.go`)
 
@@ -48,7 +53,7 @@ Ref. <http://cloudstack.apache.org/api/apidocs-4.10/>
 
 ## Volume (`volum.go`)
 
-| API | CloudStacke |
+| API | CloudStack |
 | --- | ----------- |
 | `ListVolumes(url.Values)` | [ listVolumes](http://cloudstack.apache.org/api/apidocs-4.10/apis/listVolumes.html) |
-| `GetRootVolumeForVirtualMachine(virtualMachineId)` |  listVolumes](http://cloudstack.apache.org/api/apidocs-4.10/apis/listVolumes.html) |
+| `GetRootVolumeForVirtualMachine(virtualMachineId)` |  [listVolumes](http://cloudstack.apache.org/api/apidocs-4.10/apis/listVolumes.html) |
