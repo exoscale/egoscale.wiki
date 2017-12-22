@@ -45,3 +45,10 @@ Ref. <http://cloudstack.apache.org/api/apidocs-4.10/>
 | `AddIpToNic(NicId, IpAddress, AsyncInfo)` || [addIpToNic](http://cloudstack.apache.org/api/apidocs-4.10/apis/addIpToNic.html) |
 | `RemoveIpFromNic(IpAddressId, AsyncInfo)` || [removeIpFromNic](http://cloudstack.apache.org/api/apidocs-4.10/apis/removeIpFromNic.html) |
 | `ListNics(VirtualMachineId)` || [listNics](http://cloudstack.apache.org/api/apidocs-4.10/apis/listNics.html)
+
+## Volume (`volum.go`)
+
+| API | CloudStacke |
+| --- | ----------- |
+| `ListVolumes(url.Values)` | [ listVolumes](http://cloudstack.apache.org/api/apidocs-4.10/apis/listVolumes.html) |
+| `GetRootVolumeForVirtualMachine(virtualMachineId)` |  listVolumes](http://cloudstack.apache.org/api/apidocs-4.10/apis/listVolumes.html) |
