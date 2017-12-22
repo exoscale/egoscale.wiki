@@ -51,7 +51,7 @@ Ref. <http://cloudstack.apache.org/api/apidocs-4.10/>
 | `RemoveIpFromNic(IpAddressId, AsyncInfo)` || [removeIpFromNic](http://cloudstack.apache.org/api/apidocs-4.10/apis/removeIpFromNic.html) |
 | `ListNics(VirtualMachineId)` || [listNics](http://cloudstack.apache.org/api/apidocs-4.10/apis/listNics.html)
 
-## Volume (`volum.go`)
+## Volume (`volume.go`)
 
 | API | CloudStack |
 | --- | ----------- |
