@@ -27,9 +27,10 @@ Ref. <http://cloudstack.apache.org/api/apidocs-4.10/>
 | --- | ----- | ---------- |
 | `AuthorizeSecurityGroupEgress(SecurityGroupRuleProfile, AsyncInfo)` | `CreateEgressRule` | [authorizeSecurityGroupEgress](http://cloudstack.apache.org/api/apidocs-4.10/apis/authorizeSecurityGroupEgress.html) |
 | `AuthorizeSecurityGroupIngress(SecurityGroupRuleProfile, AsyncInfo)` | `CreateIngressRule` | [authorizeSecurityGroupEgress](http://cloudstack.apache.org/api/apidocs-4.10/apis/authorizeSecurityGroupIngress.html) |
-| `CreateSecurityGroupWithRules(name string, ingress, egress []SecurityGroupRuleProfile, AsyncInfo)` || [createSecurityGroup](http://cloudstack.apache.org/api/apidocs-4.10/apis/createSecurityGroup.html) |
+| `CreateSecurityGroup(SecurityGroupProfile, AsyncInfo)` || [createSecurityGroup](http://cloudstack.apache.org/api/apidocs-4.10/apis/createSecurityGroup.html) |
+| `CreateSecurityGroupWithRules(SecurityGroupProfile, ingress, egress []SecurityGroupRuleProfile, AsyncInfo)` || [createSecurityGroup](http://cloudstack.apache.org/api/apidocs-4.10/apis/createSecurityGroup.html) |
 | `DeleteSecurityGroup(name string)` || [deleteSecurityGroup](http://cloudstack.apache.org/api/apidocs-4.10/apis/deleteSecurityGroup.html) |
-| - | `GetAllSecurityGroups`, `GetSecurityGroups` | [listSecurityGroups](http://cloudstack.apache.org/api/apidocs-4.10/apis/listSecurityGroups.html)
+| `ListSecurityGroups` | `GetAllSecurityGroups`, `GetSecurityGroups`, `GetSecurityGroupById`, `GetSecurityGroupByName` | [listSecurityGroups](http://cloudstack.apache.org/api/apidocs-4.10/apis/listSecurityGroups.html) |
 | `RevokeSecurityGroupEgress(SecurityGroupRuleId, AsyncInfo)` | `DeleteEgressRule` | [revokeSecurityGroupEgress](http://cloudstack.apache.org/api/apidocs-4.10/apis/revokeSecurityGroupEgress.html) |
 | `RevokeSecurityGroupIngress(SecurityGroupRuleId, AsyncInfo)` | `DeleteIngressRule` | [revokeSecurityGroupEgress](http://cloudstack.apache.org/api/apidocs-4.10/apis/revokeSecurityGroupIngress.html) |
 
@@ -55,5 +56,11 @@ Ref. <http://cloudstack.apache.org/api/apidocs-4.10/>
 
 | API | CloudStack |
 | --- | ----------- |
-| `ListVolumes(url.Values)` | [ listVolumes](http://cloudstack.apache.org/api/apidocs-4.10/apis/listVolumes.html) |
+| `ListVolumes(url.Values)` | [listVolumes](http://cloudstack.apache.org/api/apidocs-4.10/apis/listVolumes.html) |
 | `GetRootVolumeForVirtualMachine(virtualMachineId)` |  [listVolumes](http://cloudstack.apache.org/api/apidocs-4.10/apis/listVolumes.html) |
+
+## Async Job (`async_job.go`)
+
+| API | alias | CloudStack |
+| --- | ----- | ----------- |
+| `QueryAsyncJobResult` | `PollAsyncJob` | [queryAsyncJobResult](http://cloudstack.apache.org/api/apidocs-4.10/apis/queryAsyncJobResult.html) |
