@@ -1,4 +1,4 @@
-Ref. <http://cloudstack.apache.org/api/apidocs-4.10/>
+Ref. <http://cloudstack.apache.org/api/apidocs-4.10/> ([internally it's 4.4](http://cloudstack.apache.org/api/apidocs-4.4/TOC_User.html))
 
 ## Topology (`topology.go`)
 
