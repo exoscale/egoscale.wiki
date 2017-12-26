@@ -8,6 +8,7 @@ Ref. <http://cloudstack.apache.org/api/apidocs-4.10/> ([internally it's 4.4](htt
 | `GetAllZones() maps[string]*Zone` | [listZones](http://cloudstack.apache.org/api/apidocs-4.10/apis/listZones.html) |
 | `GetSecurityGroups(url.Values) []*SecurityGroup`| [listSecurityGroups](http://cloudstack.apache.org/api/apidocs-4.10/apis/listSecurityGroups.html) |
 | `GetAllSecurityGroups() maps[string]*SecurityGroup`| [listSecurityGroups](http://cloudstack.apache.org/api/apidocs-4.10/apis/listSecurityGroups.html) |
+| `GetAffinityGroups(url.Values)` | [listAffinityGroups](http://cloudstack.apache.org/api/apidocs-4.10/apis/listAffinityGroups.html) |
 
 ## VirtualMachine (`vm.go`)
 
@@ -23,24 +24,27 @@ Ref. <http://cloudstack.apache.org/api/apidocs-4.10/> ([internally it's 4.4](htt
 
 ## SecurityGroups (`groups.go`)
 
-| API | alias | CloudStack |
-| --- | ----- | ---------- |
-| `AuthorizeSecurityGroupEgress(SecurityGroupRuleProfile, AsyncInfo)` | `CreateEgressRule` | [authorizeSecurityGroupEgress](http://cloudstack.apache.org/api/apidocs-4.10/apis/authorizeSecurityGroupEgress.html) |
-| `AuthorizeSecurityGroupIngress(SecurityGroupRuleProfile, AsyncInfo)` | `CreateIngressRule` | [authorizeSecurityGroupEgress](http://cloudstack.apache.org/api/apidocs-4.10/apis/authorizeSecurityGroupIngress.html) |
-| `CreateSecurityGroup(SecurityGroupProfile, AsyncInfo)` || [createSecurityGroup](http://cloudstack.apache.org/api/apidocs-4.10/apis/createSecurityGroup.html) |
-| `CreateSecurityGroupWithRules(SecurityGroupProfile, ingress, egress []SecurityGroupRuleProfile, AsyncInfo)` || [createSecurityGroup](http://cloudstack.apache.org/api/apidocs-4.10/apis/createSecurityGroup.html) |
-| `DeleteSecurityGroup(name string)` || [deleteSecurityGroup](http://cloudstack.apache.org/api/apidocs-4.10/apis/deleteSecurityGroup.html) |
-| `ListSecurityGroups` | `GetAllSecurityGroups`, `GetSecurityGroups`, `GetSecurityGroupById`, `GetSecurityGroupByName` | [listSecurityGroups](http://cloudstack.apache.org/api/apidocs-4.10/apis/listSecurityGroups.html) |
-| `RevokeSecurityGroupEgress(SecurityGroupRuleId, AsyncInfo)` | `DeleteEgressRule` | [revokeSecurityGroupEgress](http://cloudstack.apache.org/api/apidocs-4.10/apis/revokeSecurityGroupEgress.html) |
-| `RevokeSecurityGroupIngress(SecurityGroupRuleId, AsyncInfo)` | `DeleteIngressRule` | [revokeSecurityGroupEgress](http://cloudstack.apache.org/api/apidocs-4.10/apis/revokeSecurityGroupIngress.html) |
+| API | CloudStack |
+| --- | ---------- |
+| `AuthorizeSecurityGroupEgress(SecurityGroupRuleProfile, AsyncInfo)` | [authorizeSecurityGroupEgress](http://cloudstack.apache.org/api/apidocs-4.10/apis/authorizeSecurityGroupEgress.html) |
+| `AuthorizeSecurityGroupIngress(SecurityGroupRuleProfile, AsyncInfo)` |  [authorizeSecurityGroupEgress](http://cloudstack.apache.org/api/apidocs-4.10/apis/authorizeSecurityGroupIngress.html) |
+| `CreateSecurityGroup(SecurityGroupProfile, AsyncInfo)` | [createSecurityGroup](http://cloudstack.apache.org/api/apidocs-4.10/apis/createSecurityGroup.html) |
+| `CreateSecurityGroupWithRules(SecurityGroupProfile, ingress, egress []SecurityGroupRuleProfile, AsyncInfo)` | [createSecurityGroup](http://cloudstack.apache.org/api/apidocs-4.10/apis/createSecurityGroup.html) |
+| `DeleteSecurityGroup(name string)` | [deleteSecurityGroup](http://cloudstack.apache.org/api/apidocs-4.10/apis/deleteSecurityGroup.html) |
+| `ListSecurityGroups` | [listSecurityGroups](http://cloudstack.apache.org/api/apidocs-4.10/apis/listSecurityGroups.html) |
+| `RevokeSecurityGroupEgress(SecurityGroupRuleId, AsyncInfo)` | [revokeSecurityGroupEgress](http://cloudstack.apache.org/api/apidocs-4.10/apis/revokeSecurityGroupEgress.html) |
+| `RevokeSecurityGroupIngress(SecurityGroupRuleId, AsyncInfo)` | [revokeSecurityGroupEgress](http://cloudstack.apache.org/api/apidocs-4.10/apis/revokeSecurityGroupIngress.html) |
 
 ## AffinityGroup (`affinitygroup.go`)
 
 
-| API | comment | CloudStack |
-| --- | ----- | ---------- |
-| `CreateAffintiyGroup(name string, AsyncInfo)` | :warning: it manages type: `host anti-affinity` :warning: | [createAffinityGroup](http://cloudstack.apache.org/api/apidocs-4.10/apis/createAffinityGroup.html) |
-| `DeleteAffinityGroup(name string, AsyncInfo)`|| [delteAffinityGroup](http://cloudstack.apache.org/api/apidocs-4.10/apis/deleteAffinityGroup.html) |
+| API | CloudStack |
+| --- | ---------- |
+| `CreateAffinityGroup(CreateAffinityGroupRequest, AsyncInfo)` | [createAffinityGroup](http://cloudstack.apache.org/api/apidocs-4.10/apis/createAffinityGroup.html) |
+| `DeleteAffinityGroup(DeleteAffinityGroupProfileRequest, AsyncInfo)`| [delteAffinityGroup](http://cloudstack.apache.org/api/apidocs-4.10/apis/deleteAffinityGroup.html) |
+| `ListAffinityGroups(ListAffinityGroupsRequest)`| [delteAffinityGroup](http://cloudstack.apache.org/api/apidocs-4.10/apis/listAffinityGroupTypes.html) |
+| `ListAffinityGroupTypes(ListAffinityGroupTypesRequets)`| [listAffinityGroupTypes](http://cloudstack.apache.org/api/apidocs-4.10/apis/listAffinityGroupTypes.html) |
+| `UpdateVMAffinityGroup(virtualMachineId, []AffinityGroups)` | **TODO** |
 
 ## IP (`ip.go`)
 
