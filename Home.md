@@ -1,7 +1,64 @@
-- [CloudStack API](api)
+## CloudStack API (v.4.4.1)
+
+http://cloudstack.apache.org/api/apidocs-4.4/TOC_User.html
+
+### Partially to fully implemented
+
+- Virtual Machine (minus `addNic`,`removeNic` and `updateDefaultNic`)
+- Snapshot (only `create`, `list`, `revert` and `delete`)
+- Volume (only `list` and `resize`)
+- Template (only `list`)
+- **Security Group**
+- **SSH**
+- **Network**
+- **Affinity Group**
+- Event (only `list`s)
+- **Address**
+- **Resource tags**
+- **Nic**
+- **Async job**
+- **Zone**
+- **Service Offering**
+- **API Discovery**
+
+(**bold** means fully implemented.)
+
+### Missing
+
+- ~~Load Balancer~~
+- ~~VPN~~
+- ~~Firewall~~
+- ~~VPC~~
+- ~~ISO~~
+- ~~Project~~
+- ~~Network ACL~~
+- ~~Usage~~
+- ~~NAT~~
+- ~~VM Group~~
+- ~~Account~~
+- ~~User~~
+- ~~PCI~~
+- ~~Limit~~
+- ~~Guest OS~~
+- ~~Resource metadata~~
+- ~~Region~~
+- ~~Network Offering~~
+- ~~Logout~~
+- ~~Login~~
+- ~~Hypervisor~~
+- ~~Disk Offering~~
+- ~~Configuration~~
+- ~~Cloud Identifier~~
 
 ## Used by
 
 - [terraform-provider-exoscale](https://github.com/exoscale/terraform-provider-exoscale)
 - [exoip](https://github.com/exoscale/exoip)
 - [etc. on godoc.org](https://godoc.org/github.com/exoscale/egoscale?importers)
+
+## Friendly projects
+
+Egoscale is a generic CloudStack API reflecting the Exoscale setup. For more generic libraries, consider the following projects.
+
+- [go-cloudstack](https://github.com/xanzy/go-cloudstack)
+- [golang-cloudstack-library](https://github.com/atsaki/golang-cloudstack-library)
