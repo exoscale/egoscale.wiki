@@ -2,9 +2,9 @@
 
 http://cloudstack.apache.org/api/apidocs-4.4/TOC_User.html
 
-### Partially to fully implemented
+### Partially and fully implemented
 
-- Virtual Machine (minus `addNic`,`removeNic` and `updateDefaultNic`)
+- **Virtual Machine**
 - Snapshot (only `create`, `list`, `revert` and `delete`)
 - Volume (only `list` and `resize`)
 - Template (only `list`)
