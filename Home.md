@@ -19,6 +19,7 @@ http://cloudstack.apache.org/api/apidocs-4.4/TOC_User.html
 - **Async job**
 - **Zone**
 - **Service Offering**
+- **Network Offering**
 - **API Discovery**
 
 (**bold** means fully implemented.)
@@ -42,7 +43,6 @@ http://cloudstack.apache.org/api/apidocs-4.4/TOC_User.html
 - ~~Guest OS~~
 - ~~Resource metadata~~
 - ~~Region~~
-- ~~Network Offering~~
 - ~~Logout~~
 - ~~Login~~
 - ~~Hypervisor~~
