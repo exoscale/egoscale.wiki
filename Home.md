@@ -54,6 +54,7 @@ http://cloudstack.apache.org/api/apidocs-4.4/TOC_User.html
 
 - [terraform-provider-exoscale](https://github.com/exoscale/terraform-provider-exoscale)
 - [exoip](https://github.com/exoscale/exoip)
+- [lego](https://github.com/xenolf/lego)
 - [etc. on godoc.org](https://godoc.org/github.com/exoscale/egoscale?importers)
 
 ## Friendly projects
