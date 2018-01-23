@@ -10,10 +10,14 @@ http://cloudstack.apache.org/api/apidocs-4.4/TOC_User.html
 - Template (only `list`)
 - **Security Group**
 - **SSH**
+- Limit (only `list`)
 - **Network**
 - **Affinity Group**
+- **VM Group**
 - Event (only `list`s)
 - **Address**
+- Account (only `list`)
+- User (only `registerUserKeys`)
 - **Resource tags**
 - **Nic**
 - **Async job**
@@ -35,11 +39,7 @@ http://cloudstack.apache.org/api/apidocs-4.4/TOC_User.html
 - ~~Network ACL~~
 - ~~Usage~~
 - ~~NAT~~
-- ~~VM Group~~
-- ~~Account~~
-- ~~User~~
 - ~~PCI~~
-- ~~Limit~~
 - ~~Guest OS~~
 - ~~Resource metadata~~
 - ~~Region~~
